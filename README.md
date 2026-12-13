@@ -1,5 +1,7 @@
 # MH370 Phase-2 5 m SAS/SSS Swath Footprint & Terrain-Degraded POD Map (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25168338.svg)](https://doi.org/10.5281/zenodo.25168338)
+
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light**
 > Do NOT post anything to X, Instagram, TikTok, or any other social media, and do NOT contact any search operator, government agency, or family member.
 
@@ -64,6 +66,14 @@ GDAL_CACHEMAX=16 python -m src.run_real_pipeline --data-dir data --sub-factor 10
 ```
 
 ![MH370 Phase-2 5 m SAS/SSS Coverage & POD Map](fig1_sas_pod_map.png)
+
+---
+
+## Citation
+
+If you use this code, data provenance, or analysis, please cite:
+
+> Pinho, R. (2026). *MH370 Phase-2 5 m SAS/SSS Swath Footprint & Terrain-Degraded POD Map (2026)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25168338 (Concept DOI: https://doi.org/10.5281/zenodo.25168337)
 
 ---
 
