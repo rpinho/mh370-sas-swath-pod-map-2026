@@ -1,0 +1,38 @@
+{
+  "seed": 20261213,
+  "total_trials": 5000,
+  "elapsed_seconds": 20.04,
+  "all_gates_passed": true,
+  "gates": {
+    "total_trials_ge_4500": true,
+    "pos1_holiday_tpr_gt_95pct": true,
+    "pos1_area_err_lt_1pct": true,
+    "pos2_canyon_tpr_b_gt_95pct": true,
+    "pos2_canyon_tpr_c_gt_95pct": true,
+    "pos2_canyon_rank1_gt_95pct": true,
+    "neg_zero_spurious_gaps": true,
+    "neg_zero_spurious_pockets": true
+  },
+  "positive_control_1_swath_holidays": {
+    "n_trials": 2000,
+    "mean_tpr": 1.0,
+    "p05_tpr": 1.0,
+    "max_relative_area_error": 8.031905278482165e-15,
+    "max_auv_infill_abs_err_km2": 2.1316282072803006e-14,
+    "rank1_holiday_pocket_rate_n400": 1.0
+  },
+  "positive_control_2_canyon_shadows": {
+    "n_trials": 2000,
+    "mean_tpr_model_b": 1.0,
+    "mean_tpr_model_c": 1.0,
+    "rank1_canyon_localization_rate_n400": 1.0
+  },
+  "negative_control_clean_flat": {
+    "n_trials": 1000,
+    "spurious_gap_fpr": 0.0,
+    "spurious_pocket_fpr": 0.0,
+    "max_area_error_km2": 0.0,
+    "min_pod_b": 0.8767330646514893,
+    "min_pod_c": 0.8562877774238586
+  }
+}

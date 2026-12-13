@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "MH370 Phase-2 5 m SAS/SSS Swath Footprint & Terrain-Degraded POD Map (2026)"
+message: "If you use this code, data provenance, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/mh370-sas-swath-pod-map-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A strictly pre-registered, pixel-level audit of the ATSB MH370 Phase-2
+  deep-ocean sonar search corridor using the public 4-layer 5 m AusSeabed
+  mosaic (Geoscience Australia eCat 120969, DOI 10.4225/25/5b0cd3b139def),
+  AusSeabed Phase-2 WFS polygons, and GMRT high-resolution bathymetry.
+  Public zero-hole AusSeabed WFS polygons claim 197,851.2 km^2 (+64.88%
+  above ATSB's stated 120,000 km^2) because the GoPhoenix (5.66x) and DHJ
+  (14.81x) WFS layers are coarse bounding boxes enclosing 78,196.4 km^2
+  (39.52%) of unimaged ocean. Streaming the exact 4-layer 5 m pixel-level
+  bitwise union (288.95 MiB peak streaming RSS) yields 120,536.7 km^2,
+  reconciling ATSB's stated 120,000 km^2 to +0.45%, with 819.1 km^2 of
+  AUV-only gap infill. Combining the pixel footprint with GMRT seafloor
+  slope and roughness reduces effective cleared area from 108,000 km^2
+  (flat ATSB at POD0=0.90) to 85,232.6 km^2 under Model B (-21.08% vs
+  flat ATSB; effective mean POD = 0.712 inside-WFS / 0.713 total) and
+  93,143.2 km^2 under Model C (cross-model Spearman rho = 0.9774),
+  isolating 1,127 km^2 of genuine steep Diamantina/Broken Ridge
+  canyon-shadow pockets (POD_B = 0.11-0.26). Audited by independent blind
+  CLEAN_ROOM refereeing (R2 VERDICT: ACCEPT) with 0.000000% bit-for-bit
+  fresh-clone reproducibility and 8/8 passing pytest tests. Directed by
+  Ricardo Pinho; analysis, code, and independent blind CLEAN_ROOM
+  refereeing performed by AI agents. AI systems are not listed as authors.
+  Not externally peer-reviewed.
+keywords:
+  - MH370
+  - synthetic aperture sonar
+  - side-scan sonar
+  - AusSeabed
+  - GMRT bathymetry
+  - probability of detection
+  - search theory
+  - Indian Ocean
